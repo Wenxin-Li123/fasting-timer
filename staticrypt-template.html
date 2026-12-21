@@ -55,12 +55,12 @@
                 -webkit-font-smoothing: antialiased;
             }
 
-            /* 照片：黑白、加对比，统一成杂志感 */
+            /* 照片：保留原色，略压暗 */
             .lk-photo {
                 position: fixed;
                 inset: 0;
                 background: #000 var(--bg-img, url("bg/1.jpg")) var(--bg-x, 50%) 30% / cover no-repeat;
-                filter: grayscale(1) contrast(1.15) brightness(0.9);
+                filter: contrast(1.05) brightness(0.92);
             }
             .lk-photo::after {
                 content: "";
